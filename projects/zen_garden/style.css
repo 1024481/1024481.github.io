@@ -26,5 +26,23 @@ body {
   --spy-card-shadow: 0 2px 16px #000c;
   --header-height: 4rem;
 }
+body {
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  background: #10141a;
+  color: #e0e6ed;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  line-height: 1.55;
+}
+
+h1, h2, h3, h4 {
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  color: #46d7b6;
+  text-transform: uppercase;
+  margin-top: 0;
+}
+
+
 
 
