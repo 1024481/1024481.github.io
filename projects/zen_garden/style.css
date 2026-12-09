@@ -12,4 +12,19 @@ body {
   margin: 0;
   padding: 0;
 }
+:root {
+  --spy-bg: #10141a;
+  --spy-panel: #181f25;
+  --spy-accent: #46d7b6;
+  --spy-accent2: #e94560;
+  --spy-text: #e0e6ed;
+  --spy-link: #46d7b6;
+  --spy-link-hover: #e94560;
+  --spy-focus: #ffe156;
+  --spy-tag: #cdd7e1;
+  --spy-tag-text: #222;
+  --spy-card-shadow: 0 2px 16px #000c;
+  --header-height: 4rem;
+}
+
 
