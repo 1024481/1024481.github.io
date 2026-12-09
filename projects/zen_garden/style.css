@@ -119,4 +119,81 @@ h1, h2, h3, h4 {
   outline: 2px solid #ffe156;
 }
 
+#main-nav ul.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  position: relative;
+}
+
+#main-nav a {
+  display: block;
+  color: #46d7b6;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+}
+
+#main-nav a:hover,
+#main-nav a:focus {
+  background: #e94560;
+  color: #ffffff;
+  outline: 2px solid #ffe156;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 13rem;
+  margin: 0;
+  padding: 0.5rem;
+  list-style: none;
+  background: #181f25;
+  border: 2px solid #e94560;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+  display: block;
+}
+
+.submenu a {
+  padding: 0.6rem;
+}
+
+main#main {
+  display: grid;
+  grid-template-areas:
+    "hero hero"
+    "news events"
+    "quicklinks quicklinks";
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  padding: 2rem 4vw;
+}
+
+#hero {
+  grid-area: hero;
+}
+
+#news {
+  grid-area: news;
+}
+
+#events {
+  grid-area: events;
+}
+
+#quick-links {
+  grid-area: quicklinks;
+}
+
 
