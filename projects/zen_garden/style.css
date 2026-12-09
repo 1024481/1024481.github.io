@@ -45,4 +45,78 @@ h1, h2, h3, h4 {
 
 
 
+#disclaimer {
+  background: #d7dce2;
+  color: #17212b;
+  padding: 1rem 2vw;
+  margin: 0;
+  border-bottom: 4px solid #46d7b6;
+  text-align: center;
+}
+
+#disclaimer p {
+  margin: 0.4rem 0;
+}
+
+#disclaimer a {
+  color: #102b3a;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+#skip-link {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  padding: 0.6rem 1rem;
+  background: #d7dce2;
+  color: #17212b;
+  z-index: 10;
+}
+
+#skip-link:focus {
+  top: 0;
+  outline: 3px solid #ffe156;
+}
+
+/* Header, logo, and utility navigation */
+#site-header {
+  background: #181f25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 3vw;
+  border-bottom: 2px solid #46d7b6;
+}
+
+#branding #logo img {
+  display: block;
+  max-width: 100%;
+  height: 3rem;
+  width: auto;
+}
+
+#utility-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#utility-nav a {
+  color: #46d7b6;
+  text-decoration: none;
+  padding: 0.25em 0.7em;
+}
+
+#utility-nav a:hover,
+#utility-nav a:focus {
+  background: #23272f;
+  color: #e94560;
+  outline: 2px solid #ffe156;
+}
+
 
