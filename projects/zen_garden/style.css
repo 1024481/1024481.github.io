@@ -342,4 +342,22 @@ main#main {
   grid-area: quicklinks;
 }
 
+ #hero {
+  2   display: flex;
+  3   align-items: center;
+  4   gap: 2rem;
+  5   padding: 2rem;
+  6   background: #181f25;
+  7   border: 2px solid #46d7b6;
+  8 }
+  9 
+ 10 .hero-image {
+ 11   display: block;
+ 12   width: 40%;
+ 13   height: auto;
+ 14 }
+ 15 
+ 16 .hero-text {
+ 17   flex: 1;
+ 18   color: #e0e6
 
