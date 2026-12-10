@@ -1,363 +1,315 @@
-#hero {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  padding: 2rem;
-  background: #181f25;
-  border: 2px solid #46d7b6;
-}
-
-.hero-image {
-  display: block;
-  width: 40%;
-  height: auto;
-}
-
-.hero-text {
-  flex: 1;
-  color: #e0e6
 /*
-  ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
-
-  All of your CSS goes in this file.
+ITD110 Zen Garden Project
+Your name: [Gabe Paulraj]
+Your design concept: A spy-inspired school homepage with a dark briefing-room palette, teal accents, and clear mission-style navigation.
 */
 body {
-  font-family: 'JetBrains Mono', 'Consolas', monospace;
-  background: #10141a;
-  color: #e0e6ed;
-  margin: 0;
-  padding: 0;
+margin: 0;
+padding: 0;
+min-height: 100vh;
+background: #10141a;
+color: #e0e6ed;
+font-family: "Consolas", "Courier New", monospace;
+line-height: 1.5;
 }
-:root {
-  --spy-bg: #10141a;
-  --spy-panel: #181f25;
-  --spy-accent: #46d7b6;
-  --spy-accent2: #e94560;
-  --spy-text: #e0e6ed;
-  --spy-link: #46d7b6;
-  --spy-link-hover: #e94560;
-  --spy-focus: #ffe156;
-  --spy-tag: #cdd7e1;
-  --spy-tag-text: #222;
-  --spy-card-shadow: 0 2px 16px #000c;
-  --header-height: 4rem;
+h1,
+h2,
+h3 {
+color: #46d7b6;
+font-family: "Trebuchet MS", Arial, sans-serif;
 }
-body {
-  font-family: "JetBrains Mono", "Consolas", monospace;
-  background: #10141a;
-  color: #e0e6ed;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
-  line-height: 1.55;
+h1,
+h2 {
+text-transform: uppercase;
+letter-spacing: 0.06em;
 }
-
-h1, h2, h3, h4 {
-  font-family: "JetBrains Mono", "Consolas", monospace;
-  color: #46d7b6;
-  text-transform: uppercase;
-  margin-top: 0;
+a {
+color: #72e3cc;
 }
-#events,
-#quick-links {
-  background: #181f25;
-  padding: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-.event-list,
-.quick-link-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.event {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  background: #23272f;
-  border-left: 4px solid #e94560;
-  padding: 0.75rem;
-  margin-bottom: 1rem;
-}
-
-.event-date {
-  color: #46d7b6;
-}
-
-.event h3 {
-  margin: 0;
-}
-
-.event a,
-.quick-link-list a,
-#footer-nav a {
-  color: #46d7b6;
-}
-
-.quick-link-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-
-.quick-link-list li {
-  flex: 1 1 200px;
-  background: #23272f;
-  padding: 1rem;
-}
-
-.quick-link-list a {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
-}
-
-.quick-link-list img {
-  width: 2rem;
-  height: 2rem;
-}
-
-#site-footer {
-  background: #141920;
-  color: #e0e6ed;
-  padding: 2rem 5vw;
-  border-top: 3px solid #e94560;
-}
-
-#footer-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  list-style: none;
-  margin: 1rem 0;
-  padding: 0;
-}
-
-#legal {
-  margin-top: 1.5rem;
-}
-
+a:hover,
 a:focus {
-  outline: 3px solid #ffe156;
-  outline-offset: 3px;
+color: #ffffff;
+outline: 3px solid #ffe156;
+outline-offset: 3px;
 }
-
-@media (max-width: 700px) {
-  main#main {
-    grid-template-areas:
-      "hero"
-      "news"
-      "events"
-      "quicklinks";
-    grid-template-columns: 1fr;
-    padding: 1rem;
-  }
-
-  #site-header {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 1rem;
-  }
-
-  #utility-nav ul,
-  #main-nav ul.menu {
-    flex-wrap: wrap;
-  }
-
-  .submenu {
-    position: static;
-    display: block;
-    border: 0;
-    box-shadow: none;
-  }
-
-  #hero {
-    flex-direction: column;
-    padding: 1rem;
-  }
-
-  .hero-image {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-  }
-}
-
-
-
-
 #disclaimer {
-  background: #d7dce2;
-  color: #17212b;
-  padding: 1rem 2vw;
-  margin: 0;
-  border-bottom: 4px solid #46d7b6;
-  text-align: center;
+padding: 0.7rem 2vw;
+background: #d7dce2;
+color: #17212b;
+border-bottom: 4px solid #46d7b6;
 }
-
 #disclaimer p {
-  margin: 0.4rem 0;
+margin: 0.35rem 0;
 }
-
 #disclaimer a {
-  color: #102b3a;
-  font-weight: bold;
-  text-decoration: underline;
+color: #102b3a;
+font-weight: bold;
+text-decoration: underline;
 }
-
 #skip-link {
-  position: absolute;
-  top: -50px;
-  left: 0;
-  padding: 0.6rem 1rem;
-  background: #d7dce2;
-  color: #17212b;
-  z-index: 10;
+position: absolute;
+top: -4rem;
+left: 0;
+z-index: 20;
+padding: 0.75rem 1rem;
+background: #d7dce2;
+color: #17212b;
 }
-
 #skip-link:focus {
-  top: 0;
-  outline: 3px solid #ffe156;
+top: 0;
 }
-
-/* Header, logo, and utility navigation */
 #site-header {
-  background: #181f25;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1rem 3vw;
-  border-bottom: 2px solid #46d7b6;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 1rem;
+padding: 1rem 4vw;
+background: #181f25;
+border-bottom: 2px solid #46d7b6;
 }
-
-#branding #logo img {
-  display: block;
-  max-width: 100%;
-  height: 3rem;
-  width: auto;
+#branding img {
+display: block;
+width: 15rem;
+max-width: 100%;
+height: auto;
 }
-
-#utility-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 1rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-#utility-nav a {
-  color: #46d7b6;
-  text-decoration: none;
-  padding: 0.25em 0.7em;
-}
-
-#utility-nav a:hover,
-#utility-nav a:focus {
-  background: #23272f;
-  color: #e94560;
-  outline: 2px solid #ffe156;
-}
-
+#utility-nav ul,
 #main-nav ul.menu {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin: 0;
+padding: 0;
+list-style: none;
 }
-
-.menu-item {
-  position: relative;
-}
-
+#utility-nav a,
 #main-nav a {
-  display: block;
-  color: #46d7b6;
-  padding: 0.7rem 1rem;
-  text-decoration: none;
+display: block;
+padding: 0.65rem 0.8rem;
+color: #72e3cc;
+text-decoration: none;
 }
-
+#utility-nav a:hover,
+#utility-nav a:focus,
 #main-nav a:hover,
 #main-nav a:focus {
-  background: #e94560;
-  color: #ffffff;
-  outline: 2px solid #ffe156;
+background: #303943;
+color: #ffffff;
 }
-
+.menu-item {
+position: relative;
+}
 .submenu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  z-index: 10;
-  min-width: 13rem;
-  margin: 0;
-  padding: 0.5rem;
-  list-style: none;
-  background: #181f25;
-  border: 2px solid #e94560;
+display: none;
+position: absolute;
+top: 100%;
+left: 0;
+z-index: 10;
+min-width: 14rem;
+margin: 0;
+padding: 0.4rem;
+list-style: none;
+background: #181f25;
+border: 2px solid #46d7b6;
 }
-
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
-  display: block;
+display: block;
 }
-
-.submenu a {
-  padding: 0.6rem;
+#main {
+display: grid;
+grid-template-areas:
+"hero hero"
+"news events"
+"quicklinks quicklinks";
+grid-template-columns: 2fr 1fr;
+gap: 1.5rem;
+width: 92%;
+margin: 0 auto;
+padding: 2rem 0;
 }
-
-main#main {
-  display: grid;
-  grid-template-areas:
-    "hero hero"
-    "news events"
-    "quicklinks quicklinks";
-  grid-template-columns: 2fr 1fr;
-  gap: 2rem;
-  padding: 2rem 4vw;
-}
-
 #hero {
-  grid-area: hero;
+grid-area: hero;
+display: flex;
+align-items: center;
+gap: 2rem;
+padding: 2rem;
+background: #181f25;
+border: 2px solid #46d7b6;
 }
-
-#news {
-  grid-area: news;
+.hero-image {
+display: block;
+width: 40%;
+height: auto;
 }
-
-#events {
-  grid-area: events;
+.hero-text {
+flex: 1;
+color: #e0e6ed;
 }
-
+.hero-text h1 {
+color: #e0e6ed;
+font-size: 2rem;
+}
+.button {
+display: inline-block;
+padding: 0.7rem 1.2rem;
+background: #46d7b6;
+color: #10141a;
+font-weight: bold;
+text-decoration: none;
+border: 2px solid #46d7b6;
+}
+.button:hover,
+.button:focus {
+background: #10141a;
+color: #ffffff;
+}
+#news,
+#events,
 #quick-links {
-  grid-area: quicklinks;
+padding: 1.5rem;
+background: #181f25;
+border: 1px solid #59636d;
 }
-
- #hero {
-  2   display: flex;
-  3   align-items: center;
-  4   gap: 2rem;
-  5   padding: 2rem;
-  6   background: #181f25;
-  7   border: 2px solid #46d7b6;
-  8 }
-  9 
- 10 .hero-image {
- 11   display: block;
- 12   width: 40%;
- 13   height: auto;
- 14 }
- 15 
- 16 .hero-text {
- 17   flex: 1;
- 18   color: #e0e6
-
+#news {
+grid-area: news;
+}
+#events {
+grid-area: events;
+}
+#quick-links {
+grid-area: quicklinks;
+}
+.card-list {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 1rem;
+}
+.card {
+padding: 1rem;
+background: #232a32;
+border: 1px solid #59636d;
+}
+.card img {
+display: block;
+width: 100%;
+height: auto;
+}
+.card h3 a {
+color: #72e3cc;
+}
+.card .date {
+color: #d7dce2;
+font-size: 0.9rem;
+}
+.event-list,
+.quick-link-list {
+margin: 0;
+padding: 0;
+list-style: none;
+}
+.event {
+display: flex;
+align-items: center;
+gap: 1rem;
+margin-bottom: 1rem;
+padding: 0.75rem;
+background: #232a32;
+border-left: 4px solid #46d7b6;
+}
+.event-date {
+min-width: 8rem;
+color: #d7dce2;
+}
+.event h3 {
+margin: 0;
+}
+.quick-link-list {
+display: flex;
+flex-wrap: wrap;
+gap: 1rem;
+}
+.quick-link-list li {
+flex: 1 1 13rem;
+padding: 0.75rem;
+background: #232a32;
+border: 1px solid #59636d;
+}
+.quick-link-list a {
+display: flex;
+align-items: center;
+gap: 0.75rem;
+color: #72e3cc;
+text-decoration: none;
+}
+.quick-link-list img {
+width: 2rem;
+height: 2rem;
+}
+#site-footer {
+padding: 2rem 4vw;
+background: #141920;
+color: #e0e6ed;
+border-top: 2px solid #46d7b6;
+}
+#district-contact img {
+max-width: 12rem;
+height: auto;
+}
+#footer-nav ul {
+display: flex;
+flex-wrap: wrap;
+gap: 0.75rem 1.5rem;
+margin: 1rem 0;
+padding: 0;
+list-style: none;
+}
+#legal {
+margin-top: 1.5rem;
+font-size: 0.9rem;
+}
+@media (max-width: 750px) {
+#main {
+grid-template-areas:
+"hero"
+"news"
+"events"
+"quicklinks";
+grid-template-columns: 1fr;
+width: 94%;
+padding: 1rem 0;
+}
+#site-header {
+align-items: flex-start;
+flex-direction: column;
+}
+#hero {
+align-items: flex-start;
+flex-direction: column;
+padding: 1rem;
+}
+.hero-image {
+width: 100%;
+}
+.card-list {
+grid-template-columns: 1fr;
+}
+.submenu {
+position: static;
+min-width: 0;
+}
+}
+@media (max-width: 480px) {
+#main-nav ul.menu {
+display: block;
+}
+.event {
+align-items: flex-start;
+flex-direction: column;
+gap: 0.25rem;
+}
+.event-date {
+min-width: 0;
+}
+}
